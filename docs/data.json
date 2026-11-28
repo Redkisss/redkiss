@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-20T01:12:27",
+ "generated": "2026-11-28T12:31:07",
  "site": {
   "title": "РЕДКИСС",
   "description": "Авторские фигурки из смолы ручной работы: милые бюсты с огромными чёрными глазами, кровь, готика и немного любви.",
@@ -32,7 +32,7 @@
   {
    "slug": "byusty",
    "name": "Бюсты",
-   "count": 5
+   "count": 4
   }
  ],
  "collections": [
@@ -47,10 +47,6 @@
   {
    "slug": "vedmy",
    "name": "Ведьмы"
-  },
-  {
-   "slug": "inoplanetyanki",
-   "name": "Инопланетянки"
   }
  ],
  "items": [
@@ -405,94 +401,6 @@
     }
    ],
    "og": "media/lilit/og.jpg"
-  },
-  {
-   "slug": "dzhiksi",
-   "title": "ДЖИКСИ",
-   "category": "byusty",
-   "categoryName": "Бюсты",
-   "collection": "inoplanetyanki",
-   "collectionName": "Инопланетянки",
-   "description": "Коллекция \"Инопланетянки\"",
-   "size": "7х13х6",
-   "material": "Фотополимерная смола",
-   "status": "В наличии",
-   "price": "3 000 ₽",
-   "isNew": false,
-   "hasVideo": false,
-   "cover": {
-    "thumb": {
-     "src": "media/dzhiksi/01-thumb.webp",
-     "w": 200,
-     "h": 268
-    },
-    "card": {
-     "src": "media/dzhiksi/01-card.webp",
-     "w": 700,
-     "h": 938
-    },
-    "large": {
-     "src": "media/dzhiksi/01-large.webp",
-     "w": 1344,
-     "h": 1800
-    }
-   },
-   "cover2": {
-    "thumb": {
-     "src": "media/dzhiksi/02-thumb.webp",
-     "w": 200,
-     "h": 250
-    },
-    "card": {
-     "src": "media/dzhiksi/02-card.webp",
-     "w": 700,
-     "h": 875
-    },
-    "large": {
-     "src": "media/dzhiksi/02-large.webp",
-     "w": 1122,
-     "h": 1402
-    }
-   },
-   "media": [
-    {
-     "type": "image",
-     "thumb": {
-      "src": "media/dzhiksi/01-thumb.webp",
-      "w": 200,
-      "h": 268
-     },
-     "card": {
-      "src": "media/dzhiksi/01-card.webp",
-      "w": 700,
-      "h": 938
-     },
-     "large": {
-      "src": "media/dzhiksi/01-large.webp",
-      "w": 1344,
-      "h": 1800
-     }
-    },
-    {
-     "type": "image",
-     "thumb": {
-      "src": "media/dzhiksi/02-thumb.webp",
-      "w": 200,
-      "h": 250
-     },
-     "card": {
-      "src": "media/dzhiksi/02-card.webp",
-      "w": 700,
-      "h": 875
-     },
-     "large": {
-      "src": "media/dzhiksi/02-large.webp",
-      "w": 1122,
-      "h": 1402
-     }
-    }
-   ],
-   "og": "media/dzhiksi/og.jpg"
   },
   {
    "slug": "kerri",
