@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T12:33:26",
+ "generated": "2026-11-28T12:34:56",
  "site": {
   "title": "РЕДКИСС",
   "description": "Авторские фигурки из смолы ручной работы: милые бюсты с огромными чёрными глазами, кровь, готика и немного любви.",
@@ -37,6 +37,10 @@
  ],
  "collections": [
   {
+   "slug": "drugoe",
+   "name": "Другое"
+  },
+  {
    "slug": "vampiry",
    "name": "Вампиры"
   },
@@ -47,6 +51,10 @@
   {
    "slug": "vedmy",
    "name": "Ведьмы"
+  },
+  {
+   "slug": "perevyortyshi",
+   "name": "Перевёртыши"
   }
  ],
  "items": [
@@ -55,8 +63,8 @@
    "title": "Цветы",
    "category": "tsvety",
    "categoryName": "Цветы",
-   "collection": "",
-   "collectionName": "",
+   "collection": "drugoe",
+   "collectionName": "Другое",
    "description": "",
    "size": "",
    "material": "Фотополимерная смола",
@@ -407,12 +415,12 @@
    "title": "КЭРРИ",
    "category": "byusty",
    "categoryName": "Бюсты",
-   "collection": "",
-   "collectionName": "",
+   "collection": "perevyortyshi",
+   "collectionName": "Перевёртыши",
    "description": "Коллекция \"Перевёртыши\"",
    "size": "",
    "material": "Фотополимерная смола",
-   "status": "",
+   "status": "В наличии",
    "price": "",
    "isNew": false,
    "hasVideo": false,
