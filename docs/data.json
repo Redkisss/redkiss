@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T12:34:56",
+ "generated": "2026-11-30T12:05:39",
  "site": {
   "title": "РЕДКИСС",
   "description": "Авторские фигурки из смолы ручной работы: милые бюсты с огромными чёрными глазами, кровь, готика и немного любви.",
@@ -32,7 +32,7 @@
   {
    "slug": "byusty",
    "name": "Бюсты",
-   "count": 4
+   "count": 5
   }
  ],
  "collections": [
@@ -515,6 +515,94 @@
     }
    ],
    "og": "media/kerri/og.jpg"
+  },
+  {
+   "slug": "anna-mariya",
+   "title": "АННА-МАРИЯ",
+   "category": "byusty",
+   "categoryName": "Бюсты",
+   "collection": "vampiry",
+   "collectionName": "Вампиры",
+   "description": "",
+   "size": "",
+   "material": "Фотополимерная смола",
+   "status": "В наличии",
+   "price": "",
+   "isNew": false,
+   "hasVideo": false,
+   "cover": {
+    "thumb": {
+     "src": "media/anna-mariya/01-thumb.webp",
+     "w": 200,
+     "h": 289
+    },
+    "card": {
+     "src": "media/anna-mariya/01-card.webp",
+     "w": 700,
+     "h": 1012
+    },
+    "large": {
+     "src": "media/anna-mariya/01-large.webp",
+     "w": 1043,
+     "h": 1508
+    }
+   },
+   "cover2": {
+    "thumb": {
+     "src": "media/anna-mariya/02-thumb.webp",
+     "w": 200,
+     "h": 250
+    },
+    "card": {
+     "src": "media/anna-mariya/02-card.webp",
+     "w": 700,
+     "h": 875
+    },
+    "large": {
+     "src": "media/anna-mariya/02-large.webp",
+     "w": 864,
+     "h": 1080
+    }
+   },
+   "media": [
+    {
+     "type": "image",
+     "thumb": {
+      "src": "media/anna-mariya/01-thumb.webp",
+      "w": 200,
+      "h": 289
+     },
+     "card": {
+      "src": "media/anna-mariya/01-card.webp",
+      "w": 700,
+      "h": 1012
+     },
+     "large": {
+      "src": "media/anna-mariya/01-large.webp",
+      "w": 1043,
+      "h": 1508
+     }
+    },
+    {
+     "type": "image",
+     "thumb": {
+      "src": "media/anna-mariya/02-thumb.webp",
+      "w": 200,
+      "h": 250
+     },
+     "card": {
+      "src": "media/anna-mariya/02-card.webp",
+      "w": 700,
+      "h": 875
+     },
+     "large": {
+      "src": "media/anna-mariya/02-large.webp",
+      "w": 864,
+      "h": 1080
+     }
+    }
+   ],
+   "og": "media/anna-mariya/og.jpg"
   }
  ]
 }
