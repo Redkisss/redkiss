@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:11:43",
+ "generated": "2026-12-02T23:22:42",
  "site": {
   "title": "РЕДКИСС",
   "description": "Авторские фигурки из смолы ручной работы: милые бюсты с огромными чёрными глазами, кровь, готика и немного любви.",
@@ -534,17 +534,17 @@
     "thumb": {
      "src": "media/anna-mariya/01-thumb.webp",
      "w": 200,
-     "h": 289
+     "h": 250
     },
     "card": {
      "src": "media/anna-mariya/01-card.webp",
      "w": 700,
-     "h": 1012
+     "h": 875
     },
     "large": {
      "src": "media/anna-mariya/01-large.webp",
-     "w": 1043,
-     "h": 1508
+     "w": 1440,
+     "h": 1800
     }
    },
    "cover2": {
@@ -570,17 +570,17 @@
      "thumb": {
       "src": "media/anna-mariya/01-thumb.webp",
       "w": 200,
-      "h": 289
+      "h": 250
      },
      "card": {
       "src": "media/anna-mariya/01-card.webp",
       "w": 700,
-      "h": 1012
+      "h": 875
      },
      "large": {
       "src": "media/anna-mariya/01-large.webp",
-      "w": 1043,
-      "h": 1508
+      "w": 1440,
+      "h": 1800
      }
     },
     {
